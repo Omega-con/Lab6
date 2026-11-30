@@ -1,5 +1,4 @@
-# Storage account de estado creada en la Fase 0 (no la gestiona este código)
-resource_group_name  = "rg-tfstate"
-storage_account_name = "tfstate5364134083"
+storage_account_name = "tfstate35680753"
 container_name       = "tfstate"
-key                  = "lab-v2.tfstate"
+key                  = "azure/terraform.tfstate"
+resource_group_name  = "rg-tfstate"
